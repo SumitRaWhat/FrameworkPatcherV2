@@ -1,0 +1,24 @@
+{
+  "device": "xaga",
+  "builds": {
+    "V14.0.1.0.TLOCNXM": {
+      "android_version": "13",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "kaorios_toolbox"
+      ],
+      "build_time": "2026-07-17T14:29:24Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "services_patched.jar": "sha256:174abdd6f4ca81ad7fae812c1a5b5de4c7707d622460fb33b2fcbe038144e04c",
+        "miui-services_patched.jar": "sha256:6b5a68df29df2f1c18f6e3967443d36e6098b21d3aa0c5b44e740d470901c141",
+        "module_zip": "sha256:952c3e1913c975c65bbf89337e82194b1d71237eb4504b6641eb3c6282b1f604"
+      },
+      "workflow_run_id": "29588057730",
+      "workflow_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/actions/runs/29588057730",
+      "release_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/releases/tag/build-tmp-29588057730"
+    }
+  },
+  "last_updated": "2026-07-17T14:30:02Z"
+}

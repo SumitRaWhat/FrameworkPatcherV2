@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "devices": {
+    "xaga": {
+      "V14.0.1.0.TLOCNXM": {
+        "android_version": "13",
+        "build_time": "2026-07-17T14:29:24Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/releases/tag/build-tmp-29588057730",
+        "workflow_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/actions/runs/29588057730",
+        "features": [
+          "disable_signature_verification",
+          "kaorios_toolbox"
+        ]
+      }
+    }
+  },
+  "last_updated": "2026-07-17T14:30:02Z",
+  "engine_version": "3.0.0"
+}
