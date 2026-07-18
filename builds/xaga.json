@@ -18,7 +18,25 @@
       "workflow_run_id": "29588057730",
       "workflow_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/actions/runs/29588057730",
       "release_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/releases/tag/build-tmp-29588057730"
+    },
+    "OS1.0.2.0": {
+      "android_version": "13",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "kaorios_toolbox"
+      ],
+      "build_time": "2026-07-18T23:52:29Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "services_patched.jar": "sha256:157a1532953ad0292f73a4f42325bd208254866851727665cddbe683bf8f3d01",
+        "miui-services_patched.jar": "sha256:9287c323302dc69eb06a46ce0e80d789a0e9dcb30cf5f4e767b3506de6e7387e",
+        "module_zip": "sha256:6f132dd265e31940e068e28d0ab23f808f2f1b5d3fb617dcb2cb6f1d025cc244"
+      },
+      "workflow_run_id": "29665923253",
+      "workflow_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/actions/runs/29665923253",
+      "release_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/releases/tag/build-tmp-29665923253"
     }
   },
-  "last_updated": "2026-07-17T14:30:02Z"
+  "last_updated": "2026-07-18T23:52:59Z"
 }

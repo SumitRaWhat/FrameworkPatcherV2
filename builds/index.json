@@ -12,9 +12,20 @@
           "disable_signature_verification",
           "kaorios_toolbox"
         ]
+      },
+      "OS1.0.2.0": {
+        "android_version": "13",
+        "build_time": "2026-07-18T23:52:29Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/releases/tag/build-tmp-29665923253",
+        "workflow_url": "https://github.com/SumitRaWhat/FrameworkPatcherV2/actions/runs/29665923253",
+        "features": [
+          "disable_signature_verification",
+          "kaorios_toolbox"
+        ]
       }
     }
   },
-  "last_updated": "2026-07-17T14:30:02Z",
+  "last_updated": "2026-07-18T23:52:59Z",
   "engine_version": "3.0.0"
 }
