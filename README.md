@@ -41,7 +41,7 @@ UI.
 ### Command Line
 ```bash
 # Clone repository
-git clone https://github.com/FrameworksForge/FrameworkPatcher.git
+git clone https://github.com/SumitRaWhat/FrameworkPatcherV2.git
 cd FrameworkPatcher
 
 # Run patcher
